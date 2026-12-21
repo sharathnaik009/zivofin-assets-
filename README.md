@@ -1,16 +1,14 @@
 # ZivoFin lender logo assets
 
-This repository stores individual image assets for the ZivoFin lender directory.
+This repository stores lender/provider marks for factual identification in ZivoFin's lender directory.
 
 ## Folders
-- `lender-logos/banks/`: bank and small-finance bank logos.
-- `lender-logos/nbfc/`: NBFC, housing-finance and lending-company logos.
+- `lender-logos/banks/`: banks and small finance banks.
+- `lender-logos/nbfc/`: NBFCs, housing finance companies and other lending providers.
 
 ## Index and coverage
-- `logo-index.csv`: one row for each of the 139 lender names from the supplied workbook, with the image path, match status, source and notes.
-- `missing-logos.csv`: lenders whose logo image is not yet packaged in this repository. Some rows include a source URL for manual retrieval.
-
-Use the image path from `logo-index.csv` to map a lender to its file. The file extension reflects the actual source format.
+- `logo-index.csv`: one row for each of the 139 lender names in the supplied workbook, with asset path, match type, source repository and notes.
+- `missing-logos.csv`: names whose logo image bytes are not yet packaged in this repository. Some have direct reference URLs.
 
 ## Important
-Logos remain the property/trademark of their respective owners. Their inclusion here does not imply any partnership or endorsement. Review `ATTRIBUTION.md` and the lender's brand usage guidance before publishing. Only display lenders that ZivoFin is entitled to identify in the given context.
+Logos remain the property/trademark of their respective owners. Their presence does not imply a partnership or endorsement. Only display lenders ZivoFin is entitled to identify in the relevant context. Check the lender's current brand guidelines before publishing. See `ATTRIBUTION.md`.
