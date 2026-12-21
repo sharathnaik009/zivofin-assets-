@@ -1,25 +1,16 @@
 # ZivoFin lender logo assets
 
-This repository stores lender logos used to identify financial institutions in ZivoFin's product and lender comparison interfaces.
+This repository stores individual image assets for the ZivoFin lender directory.
 
-## Structure
+## Folders
+- `lender-logos/banks/`: bank and small-finance bank logos.
+- `lender-logos/nbfc/`: NBFC, housing-finance and lending-company logos.
 
-- `lender-logos/`: lender SVG assets, one file per lender identity.
-- `logo-index.csv`: workbook-name to asset mapping, including source and matching notes.
-- `missing-logos.csv`: lenders that still need a verified logo source.
+## Index and coverage
+- `logo-index.csv`: one row for each of the 139 lender names from the supplied workbook, with the image path, match status, source and notes.
+- `missing-logos.csv`: lenders whose logo image is not yet packaged in this repository. Some rows include a source URL for manual retrieval.
 
-## Source and attribution
+Use the image path from `logo-index.csv` to map a lender to its file. The file extension reflects the actual source format.
 
-The initial SVG collection is sourced from the open Indian fintech asset dataset maintained by Finmarks:
-https://github.com/Finmarks/Finmarks
-
-Finmarks states that its repository's MIT licence applies to its code, schemas and metadata, **not to third-party logos**. Each logo remains the property/trademark of its respective owner. See:
-https://github.com/Finmarks/Finmarks/blob/main/docs/trademarks.md
-
-Assets are provided here for provider identification in factual comparison contexts. This repository does not grant a licence to use any brand mark, imply partnership, endorsement or certification, or replace the lender's brand guidelines. ZivoFin should verify the applicable brand usage terms before public deployment, especially for partnership or marketing placements.
-
-Where a lender entry maps to a parent or group brand, the index marks it as an alias. Replace those with a lender-specific official asset when available.
-
-## Formats
-
-SVG files are kept in their supplied vector form. Do not recolour, distort or crop brand marks.
+## Important
+Logos remain the property/trademark of their respective owners. Their inclusion here does not imply any partnership or endorsement. Review `ATTRIBUTION.md` and the lender's brand usage guidance before publishing. Only display lenders that ZivoFin is entitled to identify in the given context.
